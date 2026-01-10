@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shopping_app/Home_page.dart';
+import 'package:shopping_app/home_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -22,6 +22,7 @@ class MyApp extends StatelessWidget {
           primary: Color.fromRGBO(254, 206, 1, 1),
         ),
         textTheme: TextTheme(
+          titleLarge: TextStyle(fontWeight: FontWeight.bold, fontSize: 35),
           titleMedium: TextStyle(fontWeight: FontWeight.bold, fontSize: 20),
           bodySmall: TextStyle(fontWeight: FontWeight.bold, fontSize: 12),
         ),
