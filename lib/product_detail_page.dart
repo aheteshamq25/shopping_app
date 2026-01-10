@@ -99,7 +99,7 @@ class _ProductDetailPageState extends State<ProductDetailPage> {
                       ),
                       label: Text(
                         'Add to Cart',
-                        style: TextStyle(color: Colors.black, fontSize: 18),
+                        style: TextStyle(color: Colors.black, fontSize: 19),
                       ),
                     ),
                   ),
